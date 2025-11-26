@@ -20,18 +20,15 @@ class ProfileApp extends StatelessWidget {
         ),
         centerTitle: true,
       ),
-      // Use ListView to manage scrolling
       body: ListView(
         padding: const EdgeInsets.symmetric(vertical: 20),
         children: [
           const SizedBox(height: 20),
-          // Bind Avatar URL
           CircleAvatar(
             radius: 60,
             backgroundImage: AssetImage(profile.avatarUrl),
           ),
           const SizedBox(height: 20),
-          // Bind Name
           Text(
             profile.name,
             textAlign: TextAlign.center,
@@ -41,7 +38,6 @@ class ProfileApp extends StatelessWidget {
               color: AppColors.primary,
             ),
           ),
-          // Bind Position
           Text(
             profile.position,
             textAlign: TextAlign.center,
@@ -51,8 +47,6 @@ class ProfileApp extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 40),
-          // Loop through tiles to render ProfileTile widgets
-          // NOTE: Removed unnecessary .toList()
           ...profile.tiles.map(
             (tile) => ProfileTile(
               icon: tile.icon,

@@ -1,7 +1,3 @@
-// lib/joke.dart or similar location
-
-import 'package:flutter/material.dart';
-
 class Joke {
   final int id;
   final String title;

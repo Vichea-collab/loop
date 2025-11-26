@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 class WelcomeScreen extends StatelessWidget {
-  // Accept the callback function as a required parameter
   final void Function() startConversion;
 
   const WelcomeScreen({
@@ -32,7 +31,6 @@ class WelcomeScreen extends StatelessWidget {
         ),
         const SizedBox(height: 15),
         OutlinedButton(
-          // Call the passed function when the button is pressed
           onPressed: startConversion, 
           style: OutlinedButton.styleFrom(
               side: const BorderSide(width: 1.0, color: Colors.white)),

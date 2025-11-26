@@ -13,10 +13,8 @@ class TemperatureApp extends StatefulWidget {
 }
 
 class _TemperatureAppState extends State<TemperatureApp> {
-  // 1. State variable to track which screen to display
   bool _showWelcomeScreen = true;
 
-  // 2. Function to switch the screen (callback)
   void _startConversion() {
     setState(() {
       _showWelcomeScreen = false;
@@ -25,9 +23,8 @@ class _TemperatureAppState extends State<TemperatureApp> {
 
   @override
   Widget build(context) {
-    // 3. Conditional rendering: select the active screen
     final Widget activeScreen = _showWelcomeScreen
-        ? WelcomeScreen(startConversion: _startConversion) // Pass the callback
+        ? WelcomeScreen(startConversion: _startConversion) 
         : TemperatureScreen();
 
     return MaterialApp(
@@ -43,7 +40,7 @@ class _TemperatureAppState extends State<TemperatureApp> {
               end: Alignment.bottomRight,
             ),
           ),
-          child: activeScreen, // Use the active screen
+          child: activeScreen,
         ),
       ),
     );

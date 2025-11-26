@@ -1,5 +1,3 @@
-// lib/jokes.dart or similar location
-
 import 'joke.dart';
 
 const List<Joke> jokeDatabase = [
